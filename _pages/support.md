@@ -1,7 +1,7 @@
 ---
 layout: page
-title: donate
-permalink: /donations/
+title: support
+permalink: /support/
 nav: true
 nav_order: 10
 ---
