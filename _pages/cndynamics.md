@@ -26,12 +26,11 @@ The CNDynamics (#CNDynamics) Lab studies how microglia, the brain's resident imm
 <div>
 <p style="margin:0; font-weight:bold;">Dr. Liviu-Gabriel Bodea</p>
 <p style="margin:0.2rem 0; font-size:0.85rem;">Head, Cellular Neuroimmunometabolism Dynamics (#CNDynamics) Laboratory</p>
-<p style="margin:0; font-size:0.85rem;">✉ liviu.bodea@utas.edu.au</p>
+<p style="margin:0; font-size:0.85rem;">✉ liviu.bodea(at)utas.edu.au</p>
 <p style="margin:0.2rem 0 0; font-size:0.8rem; color:gray;">Office 437c, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
 </div>
 </a>
 </div>
-</a>
 
 ## Selected publications
 
