@@ -32,8 +32,10 @@ latest_posts:
 
 <style>
 .lab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin:1.5rem 0;}
-.lab-card{border:1.5px solid rgba(128,128,128,0.3);border-radius:12px;padding:1.25rem;display:flex;flex-direction:column;gap:0.4rem;transition:all 0.2s;}
+.lab-card{border:1.5px solid rgba(128,128,128,0.3);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:all 0.2s;}
 .lab-card:hover{border-color:rgba(128,128,128,0.7);transform:translateY(-3px);}
+.lab-card img{width:100%;height:130px;object-fit:cover;display:block;}
+.lab-body{padding:1.25rem;display:flex;flex-direction:column;gap:0.4rem;}
 .lab-card h3{margin:0;font-size:1.25rem;}
 .lab-card .full{margin:0;font-size:0.8rem;color:gray;}
 .lab-card .tag{margin:0.4rem 0;font-size:0.95rem;}
@@ -45,20 +47,26 @@ latest_posts:
 <p>Two labs, one shared mission: understanding the molecular mechanisms of brain health and disease.</p>
 
 <div class="lab-grid">
-  <div class="lab-card">
-    <h3>CNDynamics Lab</h3>
-    <p class="full">Cellular Neuroimmunometabolism Dynamics</p>
-    <p class="tag">Microglia, protein homeostasis and metabolic reprogramming in health and neurological disease.</p>
-    <p class="pi">Led by Dr. Liviu-Gabriel Bodea</p>
-    <a class="lab-btn" href="/cndynamics/">Visit lab →</a>
-  </div>
-  <div class="lab-card">
-    <h3>MNG Lab</h3>
-    <p class="full">Molecular Neurogenetics</p>
-    <p class="tag">Retrotransposon biology and how mobile genetic elements shape the developing and diseased brain.</p>
-    <p class="pi">Led by Dr. Gabriela O. Bodea</p>
-    <a class="lab-btn" href="/mng/">Visit lab →</a>
-  </div>
+<div class="lab-card">
+<img src="/assets/img/Microglia_and_neurons_wide.jpg" alt="CNDynamics Lab banner">
+<div class="lab-body">
+<h3>CNDynamics Lab</h3>
+<p class="full">Cellular Neuroimmunometabolism Dynamics</p>
+<p class="tag">Microglia, protein homeostasis and metabolic reprogramming in health and neurological disease.</p>
+<p class="pi">Led by Dr. Liviu-Gabriel Bodea</p>
+<a class="lab-btn" href="/cndynamics/">Visit lab →</a>
+</div>
+</div>
+<div class="lab-card">
+<img src="/assets/img/Microglia_and_neurons_wide.jpg" alt="MNG Lab banner">
+<div class="lab-body">
+<h3>MNG Lab</h3>
+<p class="full">Molecular Neurogenetics</p>
+<p class="tag">Retrotransposon biology and how mobile genetic elements shape the developing and diseased brain.</p>
+<p class="pi">Led by Dr. Gabriela O. Bodea</p>
+<a class="lab-btn" href="/mng/">Visit lab →</a>
+</div>
+</div>
 </div>
 
 [Meet the team](/team/) · [Explore our research](/research/) · [Join us](/join-us/)
