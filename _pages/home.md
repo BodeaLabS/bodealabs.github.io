@@ -44,7 +44,7 @@ latest_posts:
 @media (max-width:700px){.lab-grid{grid-template-columns:1fr;}}
 </style>
 
-<p>Two labs, one shared mission: understanding the molecular mechanisms of brain health and disease.</p>
+<p style="font-size:1.05rem; line-height:1.6;">Bodea Labs exists because we believe that a healthier future for the brain starts with understanding it at the molecular level, from how it is built to how it fails. Two research groups, two complementary approaches, one shared aim: to contribute to better ways of understanding, preventing and treating conditions such as Alzheimer's disease, Parkinson's disease, schizophrenia and multiple sclerosis.</p>
 
 <div class="lab-grid">
 <div class="lab-card">
@@ -52,7 +52,7 @@ latest_posts:
 <div class="lab-body">
 <h3>CNDynamics Lab</h3>
 <p class="full">Cellular Neuroimmunometabolism Dynamics</p>
-<p class="tag">Microglia, protein homeostasis and metabolic reprogramming in health and neurological disease.</p>
+<p class="tag">Studies how microglia adapt their metabolism, protein homeostasis and cellular responses in neurodegeneration and neuroinflammation, including Alzheimer's disease, frontotemporal dementia and multiple sclerosis. We also build multi-omic and imaging datasets for computational and AI approaches, and validate their predictions experimentally to identify which microglial states drive disease.</p>
 <p class="pi">Led by Dr. Liviu-Gabriel Bodea</p>
 <a class="lab-btn" href="/cndynamics/">Visit lab →</a>
 </div>
@@ -62,7 +62,7 @@ latest_posts:
 <div class="lab-body">
 <h3>MNG Lab</h3>
 <p class="full">Molecular Neurogenetics</p>
-<p class="tag">Retrotransposon biology and how mobile genetic elements shape the developing and diseased brain.</p>
+<p class="tag">Studies retrotransposon biology in neural development and in the diseased brain to understand how mobile genetic elements are regulated and what they do to neural cells. We aim to identify the mechanisms that link retrotransposon activity to brain development and disease.</p>
 <p class="pi">Led by Dr. Gabriela O. Bodea</p>
 <a class="lab-btn" href="/mng/">Visit lab →</a>
 </div>
