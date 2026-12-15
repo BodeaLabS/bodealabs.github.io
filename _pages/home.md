@@ -52,7 +52,7 @@ latest_posts:
 <div class="lab-body">
 <h3>CNDynamics Lab</h3>
 <p class="full">Cellular Neuroimmunometabolism Dynamics</p>
-<p class="tag">Studies how micro/glia adapt their metabolism, protein homeostasis and cellular responses in the healthy brain and neurological conditions such as Alzheimer's disease, frontotemporal dementia and multiple sclerosis. We build multi-omic and imaging datasets for AI approaches and validate their predictions to identify which microglial states drive disease.</p>
+<p class="tag">Studies how microglia adapt their metabolism, protein homeostasis and cellular responses in the healthy brain and neurological conditions. We build multi-omic and imaging datasets for AI approaches and validate their predictions to identify which microglial states drive disease.</p>
 <p class="pi">Led by Dr. Liviu-Gabriel Bodea</p>
 <a class="lab-btn" href="/cndynamics/">Visit lab →</a>
 </div>
