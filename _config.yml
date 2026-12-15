@@ -3,17 +3,17 @@
 # -----------------------------------------------------------------------------
 
 title: Bodea Labs - Molecular Neurogenetics & Cellular Neuroimmunometabolism Dynamics # the website title (if blank, full name will be used instead)
-first_name:
+first_name: Bodea
 middle_name: 
-last_name:
+last_name: Labs
 contact_note: >
   For collaboration enquiries, please email us or find us at the Medical Sciences Precinct, University of Tasmania.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
     A joint research website for BodeaLabs, composed of the Molecular Neurogenetics Lab (MNG) and the Cellular Neuroimmunometabolism Dynamics Lab (#CNDynamics), based at the University of Tasmania.
 footer_text: >
-  © 2026 BodeaLabs: MNG#CNDynamics.
+  BodeaLabs: Molecular Neurogenetics (MNG) and Cellular Neuroimmunometabolism Dynamics (#CNDynamics), University of Tasmania.
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-keywords: microglia, protein synthesis, neuroimmunology, Alzheimer's disease, Parkinson's disease, LINE-1, retrotransposons, Tasmania, Australia # add your own keywords or leave empty
+keywords: microglia, neuroimmunology, immunometabolism, protein homeostasis, neurodegeneration, Alzheimer's disease, frontotemporal dementia, multiple sclerosis, Parkinson's disease, retrotransposons, LINE-1, neurogenetics, Tasmania, Australia # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 apple_touch_icon: # image name in /assets/img/ (or a rooted path / absolute URL) used for iOS home-screen bookmarks; needs a real 180x180 PNG, since Safari ignores the emoji favicon above. Left empty, iOS falls back to a screenshot of the page.
