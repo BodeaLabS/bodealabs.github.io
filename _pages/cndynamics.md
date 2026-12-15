@@ -12,11 +12,7 @@ nav: false
 
 ## Research focus
 
-The CNDynamics (#CNDynamics) Lab studies how microglia, the brain's resident immune cells, respond to and shape neurological disease. We focus on:
-
-- Microglial biology and metabolic reprogramming
-- Protein homeostasis (proteostasis)
-- Alzheimer's disease, frontotemporal dementia, Parkinson's disease and multiple sclerosis
+We believe that understanding the molecular basis of brain health is essential to changing the course of neurological disease and microglia sit at the center of that question. The CNDynamics Lab studies how microglia adapt their metabolism, protein homeostasis and cellular responses in the healthy brain and in neurological conditions such as Alzheimer's disease, frontotemporal dementia and multiple sclerosis. We combine designed genetic and metabolic perturbations in primary, stem cell-derived and CRISPR-engineered models with multi-omic and imaging readouts. We build these datasets to be reusable by computational and AI approaches, and we validate their predictions experimentally to identify which microglial states drive disease.
 
 ## Lab head
 
