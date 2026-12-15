@@ -52,7 +52,7 @@ latest_posts:
 <div class="lab-body">
 <h3>CNDynamics Lab</h3>
 <p class="full">Cellular Neuroimmunometabolism Dynamics</p>
-<p class="tag">Studies how microglia adapt their metabolism, protein homeostasis and cellular responses in neurodegeneration and neuroinflammation, including Alzheimer's disease, frontotemporal dementia and multiple sclerosis. We also build multi-omic and imaging datasets for computational and AI approaches, and validate their predictions experimentally to identify which microglial states drive disease.</p>
+<p class="tag">Studies how micro/glia adapt their metabolism, protein homeostasis and cellular responses in the healthy brain and neurological conditions such as Alzheimer's disease, frontotemporal dementia and multiple sclerosis. We build multi-omic and imaging datasets for AI approaches and validate their predictions to identify which microglial states drive disease.</p>
 <p class="pi">Led by Dr. Liviu-Gabriel Bodea</p>
 <a class="lab-btn" href="/cndynamics/">Visit lab →</a>
 </div>
@@ -62,7 +62,7 @@ latest_posts:
 <div class="lab-body">
 <h3>MNG Lab</h3>
 <p class="full">Molecular Neurogenetics</p>
-<p class="tag">Studies retrotransposon biology in neural development and in the diseased brain to understand how mobile genetic elements are regulated and what they do to neural cells. We aim to identify the mechanisms that link retrotransposon activity to brain development and disease.</p>
+<p class="tag">Studies retrotransposon biology in neural development and in the diseased brain, to understand how these mobile genetic elements are regulated and what they do to neural cells. We aim to identify the mechanisms that link retrotransposon activity to brain development and disease.</p>
 <p class="pi">Led by Dr. Gabriela O. Bodea</p>
 <a class="lab-btn" href="/mng/">Visit lab →</a>
 </div>
