@@ -21,6 +21,11 @@ latest_posts:
 <style>
 .post-title { display: none; }
 .desc { display: none; }
+:root { --global-theme-color: #2698ba !important; --global-hover-color: #2698ba !important; }
+@media (min-width: 576px) {
+  #navbar .navbar-collapse-main { justify-content: center !important; }
+  #navbar .navbar-menu-list { margin-left: 0 !important; margin-right: 0 !important; }
+}
 </style>
 
 <div style="text-align: center; margin-bottom: 2rem;">
