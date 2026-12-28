@@ -53,7 +53,7 @@ latest_posts:
 <img src="/assets/img/CND_banner.jpg" alt="CNDynamics Lab banner">
 <div class="lab-body">
 <h3>CNDynamics Lab</h3>
-<p class="full" style="font-size:0.95rem; font-weight:700; color:inherit;">Cellular Neuroimmunometabolism Dynamics</p>
+<p class="full" style="font-size:0.95rem; font-weight:700; color:#A87600;">Cellular Neuroimmunometabolism Dynamics</p>
 <p class="tag">Studies how microglia adapt their metabolism, protein homeostasis and cellular responses in the healthy brain and neurological conditions. We build multi-omic and imaging datasets for AI approaches and validate their predictions to identify which microglial states drive disease.</p>
 <p class="pi">Led by Dr. Liviu-Gabriel Bodea</p>
 <a class="lab-btn" href="/cndynamics/">Visit lab →</a>
@@ -63,7 +63,7 @@ latest_posts:
 <img src="/assets/img/MNG_banner.jpg" alt="MNG Lab banner">
 <div class="lab-body">
 <h3>MNG Lab</h3>
-<p class="full" style="font-size:0.95rem; font-weight:700; color:inherit;">Molecular Neurogenetics</p>
+<p class="full" style="font-size:0.95rem; font-weight:700; color:#C0272D;">Molecular Neurogenetics</p>
 <p class="tag">Studies retrotransposon biology in neural development and in the diseased brain, to understand how these mobile genetic elements are regulated and what they do to neural cells. We aim to identify the mechanisms that link retrotransposon activity to brain development and disease.</p>
 <p class="pi">Led by Dr. Gabriela O. Bodea</p>
 <a class="lab-btn" href="/mng/">Visit lab →</a>
@@ -72,8 +72,8 @@ latest_posts:
 </div>
 
 <style>
-.lab-pill { display: inline-block !important; padding: 0 !important; border-radius: 5px; font-size: 1.25rem !important; font-weight: 700 !important; letter-spacing: 0.02em; color: #A87600 !important; background: transparent !important; line-height: 1.4; }
-.lab-pill.mng { color: #C0272D !important; }
+.lab-pill { display: inline-block !important; padding: 0.2rem 0.8rem !important; border-radius: 5px; font-size: 1.05rem !important; font-weight: 700 !important; letter-spacing: 0.02em; color: #fff !important; background: #A87600; line-height: 1.4; }
+.lab-pill.mng { background: #C0272D; }
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
