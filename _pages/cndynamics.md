@@ -7,8 +7,8 @@ nav: false
 
 <style>
 .post-title, .post-header, .post-description { display: none !important; }
-.cd-banner { width: 100%; height: 180px; border-radius: 12px; overflow: hidden; margin: 0 0 1.25rem; }
-.cd-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cd-banner { width: 100%; border-radius: 12px; overflow: hidden; margin: 0 0 1.25rem; }
+.cd-banner img { width: 100%; height: auto; display: block; }
 .cd-head { text-align: center; margin: 0 0 1.5rem; }
 .cd-head .cd-full { display: block; margin-top: 0.5rem; font-size: 1.15rem; font-weight: 700; }
 .cd-sec { text-align: center; margin: 2.25rem 0 1rem; }
@@ -51,7 +51,7 @@ nav: false
 .publications .links a::after { content: " \2197"; }
 </style>
 
-<div class="cd-banner"><img src="/assets/img/Microglia_and_neurons_wide.jpg" alt="Microglia and neurons"></div>
+<div class="cd-banner"><img src="/assets/img/CND_banner.jpg" alt="Protein interaction network"></div>
 
 <div class="cd-head">
 <span class="lab-pill">CNDynamics Lab</span>
