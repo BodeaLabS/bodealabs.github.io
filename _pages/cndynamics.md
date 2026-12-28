@@ -76,12 +76,11 @@ nav: false
 <div class="cd-pi">
 <img src="/assets/img/Liviu-photo.jpg" alt="Dr. Liviu-Gabriel Bodea">
 <div>
-<p class="cd-name"><a href="/team/liviu/">Liviu-Gabriel Bodea</a></p>
+<p class="cd-name"><a href="/team/liviu/">Dr. Liviu-Gabriel Bodea</a></p>
 <p>Senior Research Fellow</p>
 <p><span class="lab-pill">CNDynamics Lab</span> Head</p>
 <p>Menzies Institute for Medical Research, University of Tasmania</p>
-<p>liviu.bodea (at) utas.edu.au</p>
-<p>Office 437c, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
+<p>✉ liviu.bodea (at) utas.edu.au</p>
 </div>
 </div>
 
