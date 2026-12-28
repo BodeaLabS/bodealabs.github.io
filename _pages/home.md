@@ -25,7 +25,7 @@ latest_posts:
 
 <div style="text-align: center; margin-bottom: 2rem;">
 <img src="/assets/img/BodeaLabsLogoColor.png" alt="Bodea Labs" style="display: block; margin: 0 auto 1rem; height: 180px; width: auto; max-width: 100%;">
-<p style="font-size: 1.3rem; margin: 0;">Molecular Neurogenetics Lab &amp; Cellular Neuroimmunometabolism Dynamics Lab</p>
+<p style="font-size: 1.3rem; margin: 0;"><strong>Molecular Neurogenetics Lab</strong> &amp; <strong>Cellular Neuroimmunometabolism Dynamics Lab</strong></p>
 </div>
 
 <style>
