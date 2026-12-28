@@ -71,4 +71,20 @@ latest_posts:
 </div>
 </div>
 
+<style>
+.lab-pill { display: inline-block !important; padding: 0.2rem 0.8rem !important; border-radius: 5px; font-size: 1.05rem !important; font-weight: 700 !important; letter-spacing: 0.02em; color: #fff !important; background: #A87600; line-height: 1.4; }
+.lab-pill.mng { background: #C0272D; }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("body *").forEach(function (el) {
+    if (el.children.length > 0) return;
+    if (el.closest("nav, #navbar, header, footer")) return;
+    var t = el.textContent.trim();
+    if (t === "CNDynamics Lab") { el.classList.add("lab-pill"); }
+    if (t === "MNG Lab") { el.classList.add("lab-pill", "mng"); }
+  });
+});
+</script>
+
 [Meet the team](/team/) · [Explore our research](/research/) · [Join us](/join-us/)
