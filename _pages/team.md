@@ -21,8 +21,9 @@ nav_order: 4
 .tm-person img, .tm-ph { width: 130px; height: 130px; flex: none; border-radius: 6px; object-fit: cover; }
 .tm-ph { display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 600; color: var(--global-text-color); background: rgba(128,128,128,0.2); }
 .tm-name { margin: 0 0 0.25rem; font-size: 1.1rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1.25; color: var(--global-theme-color); }
-.tm-name a { color: var(--global-theme-color) !important; text-decoration: none !important; }
-.tm-name a:hover { text-decoration: underline !important; }
+.tm-name a { color: var(--global-theme-color) !important; text-decoration: underline !important; text-underline-offset: 4px; }
+.tm-name a:hover { opacity: 0.75; }
+.tm-person > a { display: flex; flex: none; }
 .tm-title { margin: 0 0 0.3rem; font-size: 0.9rem; }
 .tm-lab { margin: 0 0 0.3rem; font-size: 0.9rem; }
 .tm-email { margin: 0 0 0.3rem; font-size: 0.85rem; }
@@ -39,7 +40,7 @@ nav_order: 4
 <div class="tm-cols">
 <div class="tm-col">
 <div class="tm-person">
-<img src="/assets/img/Liviu-photo.jpg" alt="Dr. Liviu-Gabriel Bodea">
+<a href="/team/liviu/"><img src="/assets/img/Liviu-photo.jpg" alt="Dr. Liviu-Gabriel Bodea"></a>
 <div>
 <p class="tm-name"><a href="/team/liviu/">Dr. Liviu-Gabriel Bodea</a></p>
 <p class="tm-title">Senior Research Fellow</p>
@@ -51,7 +52,7 @@ nav_order: 4
 </div>
 <div class="tm-col">
 <div class="tm-person">
-<img src="/assets/img/Gabriela-photo.jpg" alt="Dr. Gabriela O. Bodea">
+<a href="/team/gabriela/"><img src="/assets/img/Gabriela-photo.jpg" alt="Dr. Gabriela O. Bodea"></a>
 <div>
 <p class="tm-name"><a href="/team/gabriela/">Dr. Gabriela O. Bodea</a></p>
 <p class="tm-title">Senior Lecturer</p>
