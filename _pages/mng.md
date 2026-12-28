@@ -34,6 +34,8 @@ nav: false
 @media (max-width: 700px) { .cd-team.two { grid-template-columns: 1fr; } }
 
 .cd-member { border: 1.5px solid rgba(128,128,128,0.3); border-radius: 12px; padding: 0.9rem 1rem; }
+.cd-member img, .cd-ph { display: block; width: 110px; height: 110px; margin: 0 auto 0.6rem; border-radius: 6px; object-fit: cover; }
+.cd-ph { display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 600; color: var(--global-text-color); background: rgba(128,128,128,0.2); }
 .cd-member b { display: block; color: var(--global-theme-color); text-transform: uppercase; font-size: 0.95rem; }
 .cd-member span { font-size: 0.9rem; }
 .cd-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 2rem 0 1rem; }
@@ -89,8 +91,8 @@ nav: false
 <h2 class="cd-sec">Current team</h2>
 
 <div class="cd-team two">
-<div class="cd-member"><b>Mitra Farahmandnezhad</b><span>PhD Student</span></div>
-<div class="cd-member"><b>Jenny Smith</b><span>Research Assistant</span></div>
+<div class="cd-member"><div class="cd-ph">MF</div><b>Mitra Farahmandnezhad</b><span>PhD Student</span></div>
+<div class="cd-member"><img src="/assets/img/JennySmith-photo.jpg" alt="Jenny Smith"><b>Jenny Smith</b><span>Research Assistant</span></div>
 </div>
 
 <h2 class="cd-sec">Selected publications</h2>
