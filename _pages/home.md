@@ -34,8 +34,8 @@ latest_posts:
 
 <style>
 .lab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;margin:1.5rem 0;}
-.lab-card{border:1.5px solid rgba(128,128,128,0.3);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:all 0.2s;}
-.lab-card:hover{border-color:rgba(128,128,128,0.7);transform:translateY(-3px);}
+.lab-card{border:1.5px solid rgba(128,128,128,0.3);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:all 0.2s;box-shadow:0 2px 10px rgba(0,0,0,0.12);}
+.lab-card:hover{border-color:rgba(128,128,128,0.7);transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,0.25);}
 .lab-card img{width:100%;height:130px;object-fit:cover;display:block;}
 .lab-body{padding:1.25rem;display:flex;flex-direction:column;gap:0.4rem;}
 .lab-card h3{margin:0;font-size:1.25rem;}
