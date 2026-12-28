@@ -34,27 +34,27 @@ nav_order: 6
 <div class="sp-grid">
 
 <a class="sp-card" href="https://www.nhmrc.gov.au/" target="_blank" rel="noopener">
-<div class="sp-logo"><img src="/assets/img/logos/nhmrc.png" alt="NHMRC" onerror="this.style.display='none'"></div>
+<div class="sp-logo"><img src="/assets/img/nhmrc.png" alt="NHMRC" onerror="this.style.display='none'"></div>
 <div class="sp-body"><span class="sp-name">NHMRC</span><span class="sp-desc">National Health and Medical Research Council</span></div>
 </a>
 
 <a class="sp-card" href="https://www.bbrfoundation.org/" target="_blank" rel="noopener">
-<div class="sp-logo"><img src="/assets/img/logos/bbrf.png" alt="BBRF" onerror="this.style.display='none'"></div>
+<div class="sp-logo"><img src="/assets/img/bbrf.png" alt="BBRF" onerror="this.style.display='none'"></div>
 <div class="sp-body"><span class="sp-name">BBRF</span><span class="sp-desc">Brain and Behavior Research Foundation</span></div>
 </a>
 
 <a class="sp-card" href="https://www.dementia.org.au/" target="_blank" rel="noopener">
-<div class="sp-logo"><img src="/assets/img/logos/dementia-australia.png" alt="Dementia Australia" onerror="this.style.display='none'"></div>
+<div class="sp-logo"><img src="/assets/img/dementia-australia.png" alt="Dementia Australia" onerror="this.style.display='none'"></div>
 <div class="sp-body"><span class="sp-name">Dementia Australia</span><span class="sp-desc">Dementia Australia Research Foundation</span></div>
 </a>
 
 <a class="sp-card" href="https://www.uq.edu.au/" target="_blank" rel="noopener">
-<div class="sp-logo"><img src="/assets/img/logos/uq.png" alt="University of Queensland" onerror="this.style.display='none'"></div>
+<div class="sp-logo"><img src="/assets/img/uq.png" alt="University of Queensland" onerror="this.style.display='none'"></div>
 <div class="sp-body"><span class="sp-name">University of Queensland</span><span class="sp-desc">Queensland Brain Institute and School of Biomedical Sciences</span></div>
 </a>
 
 <a class="sp-card" href="https://www.utas.edu.au/menzies" target="_blank" rel="noopener">
-<div class="sp-logo"><img src="/assets/img/logos/menzies.png" alt="Menzies Institute for Medical Research" onerror="this.style.display='none'"></div>
+<div class="sp-logo"><img src="/assets/img/menzies.png" alt="Menzies Institute for Medical Research" onerror="this.style.display='none'"></div>
 <div class="sp-body"><span class="sp-name">Menzies Institute</span><span class="sp-desc">Menzies Institute for Medical Research, University of Tasmania</span></div>
 </a>
 
