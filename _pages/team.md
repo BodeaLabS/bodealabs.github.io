@@ -17,6 +17,9 @@ nav_order: 4
 .tm-col:first-child .tm-person { flex-direction: row-reverse; }
 @media (max-width: 760px) { .tm-col:first-child .tm-person { flex-direction: row; } }
 .tm-head { text-align: center; margin-top: 2rem; }
+.tm-pi { padding: 1rem; border: 1px solid var(--global-divider-color); border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.12); }
+.tm-pi .tm-lab { display: flex; align-items: center; gap: 0.5rem; margin: 0.2rem 0 0.5rem; }
+.tm-pi .lab-pill { flex: 1; padding: 0.35rem 0.8rem; font-size: 1rem; }
 .tm-person { display: flex; align-items: center; gap: 1.25rem; }
 .tm-person img, .tm-ph { width: 130px; height: 130px; flex: none; border-radius: 6px; object-fit: cover; }
 .tm-ph { display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 600; color: var(--global-text-color); background: rgba(128,128,128,0.2); }
@@ -39,7 +42,7 @@ nav_order: 4
 
 <div class="tm-cols">
 <div class="tm-col">
-<div class="tm-person">
+<div class="tm-person tm-pi">
 <a href="/team/liviu/"><img src="/assets/img/Liviu-photo.jpg" alt="Dr. Liviu-Gabriel Bodea"></a>
 <div>
 <p class="tm-name"><a href="/team/liviu/">Dr. Liviu-Gabriel Bodea</a></p>
@@ -51,7 +54,7 @@ nav_order: 4
 </div>
 </div>
 <div class="tm-col">
-<div class="tm-person">
+<div class="tm-person tm-pi">
 <a href="/team/gabriela/"><img src="/assets/img/Gabriela-photo.jpg" alt="Dr. Gabriela O. Bodea"></a>
 <div>
 <p class="tm-name"><a href="/team/gabriela/">Dr. Gabriela O. Bodea</a></p>
