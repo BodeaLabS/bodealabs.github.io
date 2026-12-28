@@ -82,7 +82,6 @@ nav: false
 <p>Menzies Institute for Medical Research, University of Tasmania</p>
 <p>liviu.bodea (at) utas.edu.au</p>
 <p>Office 437c, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
-<p class="cd-links"><a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp; <a href="https://www.linkedin.com/in/liviu-gabriel-bodea/" target="_blank" rel="noopener">LinkedIn</a></p>
 </div>
 </div>
 
