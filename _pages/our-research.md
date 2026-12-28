@@ -24,25 +24,25 @@ nav_order: 2
 
 <div class="rs-grid">
 <div class="rs-card">
-<span class="rs-lab">CND</span>
+<span class="rs-lab">CNDynamics Lab</span>
 <h3>Microglial metabolism and protein homeostasis</h3>
 <p>How microglia adapt their metabolism, protein homeostasis and cellular responses in the healthy brain and in conditions such as Alzheimer's disease, frontotemporal dementia and multiple sclerosis.</p>
 <a class="rs-btn" href="/cndynamics/">Visit lab →</a>
 </div>
 <div class="rs-card">
-<span class="rs-lab">CND</span>
+<span class="rs-lab">CNDynamics Lab</span>
 <h3>Multi-omic and imaging datasets for AI</h3>
 <p>We build multi-omic and imaging datasets for AI approaches and validate their predictions, to identify which microglial states drive disease.</p>
 <a class="rs-btn" href="/cndynamics/">Visit lab →</a>
 </div>
 <div class="rs-card">
-<span class="rs-lab mng">MNG</span>
+<span class="rs-lab mng">MNG Lab</span>
 <h3>Retrotransposons in neural development</h3>
 <p>How mobile genetic elements are regulated during neural development, and what they do to neural cells.</p>
 <a class="rs-btn" href="/mng/">Visit lab →</a>
 </div>
 <div class="rs-card">
-<span class="rs-lab mng">MNG</span>
+<span class="rs-lab mng">MNG Lab</span>
 <h3>Retrotransposons in the diseased brain</h3>
 <p>The mechanisms that link retrotransposon activity to brain development and disease.</p>
 <a class="rs-btn" href="/mng/">Visit lab →</a>
