@@ -8,7 +8,7 @@ nav: false
 <style>
 .post-title, .post-header, .post-description { display: none !important; }
 .cd-banner { width: 100%; border-radius: 12px; overflow: hidden; margin: 0 0 1.25rem; }
-.cd-banner img { width: 100%; height: auto; display: block; }
+.cd-banner img { width: 100%; aspect-ratio: 6.8 / 1; object-fit: cover; display: block; }
 .cd-head { text-align: center; margin: 0 0 1.5rem; }
 .cd-head .cd-full { display: block; margin-top: 0.5rem; font-size: 1.15rem; font-weight: 700; }
 .cd-sec { text-align: center; margin: 2.25rem 0 1rem; }
@@ -31,6 +31,8 @@ nav: false
 .cd-team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; max-width: 760px; margin: 0 auto; text-align: center; }
 @media (max-width: 700px) { .cd-team { grid-template-columns: 1fr; } }
 .cd-member { border: 1.5px solid rgba(128,128,128,0.3); border-radius: 12px; padding: 0.9rem 1rem; }
+.cd-member img, .cd-ph { display: block; width: 110px; height: 110px; margin: 0 auto 0.6rem; border-radius: 6px; object-fit: cover; }
+.cd-ph { display: flex; align-items: center; justify-content: center; font-size: 1.8rem; font-weight: 600; color: var(--global-text-color); background: rgba(128,128,128,0.2); }
 .cd-member b { display: block; color: var(--global-theme-color); text-transform: uppercase; font-size: 0.95rem; }
 .cd-member span { font-size: 0.9rem; }
 .cd-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 2rem 0 1rem; }
@@ -79,16 +81,16 @@ nav: false
 <p><span class="lab-pill">CNDynamics Lab</span> Head</p>
 <p>liviu.bodea (at) utas.edu.au</p>
 <p>Office 437c, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
-<p class="cd-links"><a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
+<p class="cd-links"><a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> &nbsp; <a href="https://www.linkedin.com/in/liviu-gabriel-bodea/" target="_blank" rel="noopener">LinkedIn</a></p>
 </div>
 </div>
 
 <h2 class="cd-sec">Current team</h2>
 
 <div class="cd-team">
-<div class="cd-member"><b>Pouria Mosaddeghi</b><span>PhD Student</span></div>
-<div class="cd-member"><b>Rochelle Woodland</b><span>PhD Student</span></div>
-<div class="cd-member"><b>Surbhi Agarwal</b><span>Research Assistant</span></div>
+<div class="cd-member"><div class="cd-ph">PM</div><b>Pouria Mosaddeghi</b><span>PhD Student</span></div>
+<div class="cd-member"><div class="cd-ph">RW</div><b>Rochelle Woodland</b><span>PhD Student</span></div>
+<div class="cd-member"><img src="/assets/img/SurbhiAgrawal-photo.jpg" alt="Surbhi Agarwal"><b>Surbhi Agarwal</b><span>Research Assistant</span></div>
 </div>
 
 <h2 class="cd-sec">Selected publications</h2>
