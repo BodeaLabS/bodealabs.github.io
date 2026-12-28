@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Gabriela O. Bodea
+title: Dr. Gabriela O. Bodea
 permalink: /team/gabriela/
 nav: false
 ---
@@ -67,12 +67,12 @@ nav: false
 <div class="bp-top">
 <img src="/assets/img/Gabriela-photo.jpg" alt="Dr. Gabriela O. Bodea">
 <div>
-<p class="bp-name">Gabriela O. Bodea</p>
+<p class="bp-name">Dr. Gabriela O. Bodea</p>
 <p>Senior Lecturer</p>
 <p><span class="lab-pill mng">MNG Lab</span> Head</p>
 <p>School of Medicine, University of Tasmania</p>
-<p>gabriela.bodea (at) utas.edu.au</p>
 <p>Office 414A, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
+<p>✉ gabriela.bodea (at) utas.edu.au</p>
 <p class="bp-links"><a href="https://scholar.google.com/citations?hl=en&amp;user=g_jV6cYAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/gabriela-bodea-7a29334b/" target="_blank" rel="noopener">LinkedIn</a></p>
 </div>
 </div>
