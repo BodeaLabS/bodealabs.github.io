@@ -206,3 +206,14 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+/* Bodea Labs: centre the top menu on screens wider than a phone */
+@media (min-width: 576px) {
+  #navbar .navbar-collapse-main {
+    justify-content: center !important;
+  }
+
+  #navbar .navbar-menu-list {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
