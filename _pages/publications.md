@@ -2,6 +2,7 @@
 layout: page
 title: publications
 permalink: /publications/
+description: Selected publications from the CNDynamics and MNG labs.
 nav: true
 nav_order: 3
 ---
@@ -10,16 +11,18 @@ nav_order: 3
 .publications h2.bibliography { display: none; }
 .publications .abbr { display: none; }
 .publications .periodical, .publications .periodical em { color: var(--global-theme-color); }
+.publications .periodical { margin-bottom: 0.15rem; }
+.publications .title { font-weight: 600; }
 .pub-all { margin: 0 0 2rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .pub-all a { display: inline-block; padding: 0.5rem 1.2rem; border: 1.5px solid currentColor; border-radius: 6px; text-decoration: none; font-weight: 700; }
-.lab-tag { display: inline-block; margin-left: 0.4rem; padding: 0.05rem 0.45rem; border: 1.5px solid currentColor; border-radius: 4px; font-size: 0.7rem; font-weight: 700; vertical-align: middle; }
+.lab-tag { display: inline-block; margin-right: 0.4rem; padding: 0.05rem 0.45rem; border: 1.5px solid currentColor; border-radius: 4px; font-size: 0.7rem; font-weight: 700; vertical-align: middle; }
 .lab-tag.cnd { color: #B8860B; }
 .lab-tag.mng { color: #C0272D; }
 </style>
 
 <div class="pub-all">
-<a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Liviu's full list on Google Scholar →</a>
-<a href="https://scholar.google.com/citations?hl=en&amp;user=g_jV6cYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Gabriela's full list on Google Scholar →</a>
+<a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">CNDynamics full list on Google Scholar →</a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=g_jV6cYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">MNG full list on Google Scholar →</a>
 </div>
 
 <div class="publications">
@@ -77,16 +80,29 @@ document.addEventListener("DOMContentLoaded", function () {
 "dinu2011adapted":"MNG",
 "dragomir2007effect":"CND+MNG"
   };
-  Object.keys(labs).forEach(function (key) {
-    var entry = document.getElementById(key);
-    if (!entry) { return; }
-    var target = entry.querySelector(".title") || entry;
-    labs[key].split("+").forEach(function (lab) {
-      var tag = document.createElement("span");
-      tag.className = "lab-tag " + lab.toLowerCase();
-      tag.textContent = lab;
-      target.appendChild(tag);
-    });
+  document.querySelectorAll(".publications .title").forEach(function (title) {
+    var box = title.parentNode;
+    box.style.display = "flex";
+    box.style.flexDirection = "column";
+    var per = box.querySelector(".periodical");
+    var au = box.querySelector(".author");
+    var links = box.querySelector(".links");
+    if (per) { per.style.order = 1; }
+    title.style.order = 2;
+    if (au) { au.style.order = 3; }
+    if (links) { links.style.order = 4; }
+    var holder = box.id ? box : title.closest("[id]");
+    var key = holder ? holder.id : null;
+    if (key && labs[key] && per) {
+      var frag = document.createDocumentFragment();
+      labs[key].split("+").forEach(function (lab) {
+        var tag = document.createElement("span");
+        tag.className = "lab-tag " + lab.toLowerCase();
+        tag.textContent = lab;
+        frag.appendChild(tag);
+      });
+      per.insertBefore(frag, per.firstChild);
+    }
   });
   document.querySelectorAll(".publications a[href*='doi.org']").forEach(function (a) {
     if (a.textContent.trim().length <= 20) { a.textContent = "link"; }
