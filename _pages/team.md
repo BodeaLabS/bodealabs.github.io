@@ -18,11 +18,10 @@ nav_order: 4
 @media (max-width: 760px) { .tm-col:first-child .tm-person { flex-direction: row; } }
 .tm-head { text-align: center; margin-top: 2rem; }
 .tm-pi { position: relative; padding: 1rem; border: 1px solid var(--global-divider-color); border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.12); cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
-.tm-pi:hover { transform: translateY(-5px) rotate(-0.4deg); box-shadow: 0 10px 24px rgba(0,0,0,0.25); border-color: var(--global-theme-color); }
+.tm-pi:hover { transform: translateY(-5px) rotate(-0.4deg); box-shadow: 0 10px 24px rgba(0,0,0,0.25); }
 .tm-pi .tm-name a::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 12px; }
 .tm-pi .tm-links, .tm-pi .tm-email { position: relative; z-index: 2; }
-.tm-pi .tm-lab { display: flex; align-items: center; gap: 0.5rem; margin: 0.2rem 0 0.5rem; }
-.tm-pi .lab-pill { flex: 1; padding: 0.35rem 0.8rem; font-size: 1rem; }
+.tm-pi .tm-lab { margin: 0.2rem 0 0.5rem; }
 .tm-person { display: flex; align-items: center; gap: 1.25rem; }
 .tm-person img, .tm-ph { width: 130px; height: 130px; flex: none; border-radius: 6px; object-fit: cover; }
 .tm-ph { display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: 600; color: var(--global-text-color); background: rgba(128,128,128,0.2); }
@@ -52,7 +51,7 @@ nav_order: 4
 <p class="tm-title">Senior Research Fellow</p>
 <p class="tm-lab"><span class="lab-pill">CNDynamics Lab</span> Head</p>
 <p class="tm-email">✉ liviu.bodea (at) utas.edu.au</p>
-<p class="tm-links"><a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><span>|</span><a href="https://www.linkedin.com/in/liviu-gabriel-bodea/" target="_blank" rel="noopener">LinkedIn</a></p>
+<p class="tm-links"><a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
 </div>
 </div>
 </div>
@@ -64,7 +63,7 @@ nav_order: 4
 <p class="tm-title">Senior Lecturer</p>
 <p class="tm-lab"><span class="lab-pill mng">MNG Lab</span> Head</p>
 <p class="tm-email">✉ gabriela.bodea (at) utas.edu.au</p>
-<p class="tm-links"><a href="https://scholar.google.com/citations?user=g_jV6cYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><span>|</span><a href="https://www.linkedin.com/in/gabriela-bodea-7a29334b/" target="_blank" rel="noopener">LinkedIn</a></p>
+<p class="tm-links"><a href="https://scholar.google.com/citations?user=g_jV6cYAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
 </div>
 </div>
 </div>
