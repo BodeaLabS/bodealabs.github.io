@@ -84,7 +84,7 @@ nav: false
 <p><span class="lab-pill mng">MNG Lab</span> Head</p>
 <p>School of Medicine, University of Tasmania</p>
 <p>Office 414A, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
-<p>gabriela.bodea (at) utas.edu.au</p>
+<p>✉ gabriela.bodea (at) utas.edu.au</p>
 </div>
 </div>
 
