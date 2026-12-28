@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Team
+title: team
 permalink: /team/
 nav: true
 nav_order: 4
@@ -29,7 +29,7 @@ nav_order: 4
 .tm-links span { opacity: 0.5; margin: 0 0.4rem; }
 </style>
 
-<img src="/assets/img/Team_banner.jpg" alt="The Bodea Labs team" style="display: block; width: 100%; max-width: 900px; height: auto; margin: 0 auto 1rem; border-radius: 10px;">
+<img src="/assets/img/Team_banner.jpg" alt="The Bodea Labs team" style="display: block; width: 100%; max-width: 650px; height: auto; margin: 0 auto 1rem; border-radius: 10px;">
 
 <h2 class="tm-head">Principal Investigators</h2>
 
