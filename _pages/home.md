@@ -16,9 +16,6 @@ latest_posts:
   enabled: false
   scrollable: false # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
-
-nav: true
-nav_order: 1
 ---
 
 <style>
