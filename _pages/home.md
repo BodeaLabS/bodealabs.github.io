@@ -72,8 +72,8 @@ latest_posts:
 </div>
 
 <style>
-.lab-pill { display: inline-block !important; padding: 0.2rem 0.8rem !important; border-radius: 5px; font-size: 1.05rem !important; font-weight: 700 !important; letter-spacing: 0.02em; color: #fff !important; background: #A87600; line-height: 1.4; }
-.lab-pill.mng { background: #C0272D; }
+.lab-pill { display: inline-block !important; padding: 0.2rem 0.8rem !important; border-radius: 5px; font-size: 1.05rem !important; font-weight: 700 !important; letter-spacing: 0.02em; color: #A87600 !important; background: #fff; line-height: 1.4; }
+.lab-pill.mng { color: #C0272D !important; background: #fff; }
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
