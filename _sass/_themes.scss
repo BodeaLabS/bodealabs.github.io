@@ -221,3 +221,11 @@ html[data-theme-setting="light"] {
 /* Bodea Labs: lab labels, same look on every page */
 .lab-pill { display: inline-block; padding: 0.15rem 0.7rem; border-radius: 5px; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.02em; line-height: 1.4; color: #fff !important; background: #A87600; text-decoration: none !important; }
 .lab-pill.mng { background: #C0272D; }
+
+
+/* Bodea Labs: teal site title */
+#navbar .navbar-brand,
+#navbar .navbar-brand.title,
+#navbar a.title {
+  color: var(--global-theme-color) !important;
+}
