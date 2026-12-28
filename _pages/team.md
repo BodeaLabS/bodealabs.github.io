@@ -8,9 +8,12 @@ nav_order: 4
 
 <style>
 .post-title, .post-header { display: none !important; }
-.tm-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 2.5rem; max-width: 760px; margin: 1.5rem auto 3rem; align-items: start; }
-@media (max-width: 760px) { .tm-cols { grid-template-columns: 1fr; } }
-.tm-col { display: flex; flex-direction: column; gap: 2rem; }
+.tm-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 2.5rem; max-width: 760px; margin: 1.5rem auto 3rem; align-items: center; grid-auto-flow: dense; }
+@media (max-width: 760px) { .tm-cols { grid-template-columns: 1fr; } .tm-col .tm-person { grid-column: 1 !important; } }
+.tm-col { display: contents; }
+.tm-col:first-child .tm-person { grid-column: 1; }
+.tm-col:last-child .tm-person { grid-column: 2; }
+.tm-person > div:last-child { flex: 1; min-width: 0; }
 .tm-col:first-child .tm-person { flex-direction: row-reverse; }
 @media (max-width: 760px) { .tm-col:first-child .tm-person { flex-direction: row; } }
 .tm-head { text-align: center; margin-top: 2rem; }
