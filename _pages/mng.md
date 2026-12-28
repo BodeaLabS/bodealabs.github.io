@@ -82,9 +82,9 @@ nav: false
 <p class="cd-name"><a href="/team/gabriela/">Gabriela O. Bodea</a></p>
 <p>Senior Lecturer</p>
 <p><span class="lab-pill mng">MNG Lab</span> Head</p>
+<p>School of Medicine, University of Tasmania</p>
 <p>gabriela.bodea (at) utas.edu.au</p>
-<p>Office 240, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
-<p class="cd-links"><a href="https://scholar.google.com/citations?hl=en&amp;user=g_jV6cYAAAAJ" target="_blank" rel="noopener">Google Scholar</a></p>
+<p>Office 414A, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
 </div>
 </div>
 
