@@ -22,7 +22,7 @@ nav_order: 5
 .ju-ack { font-style: italic; }
 </style>
 
-## Get in touch
+## Join us
 
 We are always keen to hear from motivated students, postdoctoral researchers and collaborators interested in microglial biology, retrotransposons and neurodegeneration. Please email the relevant lab head with your CV, a short statement of your research interests, and the names of two referees.
 
