@@ -7,6 +7,7 @@ nav_order: 4
 ---
 
 <style>
+.post-title, .post-header { display: none !important; }
 .tm-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem 2.5rem; max-width: 760px; margin: 1.5rem auto 3rem; align-items: start; }
 @media (max-width: 760px) { .tm-cols { grid-template-columns: 1fr; } }
 .tm-col { display: flex; flex-direction: column; gap: 2rem; }
