@@ -14,7 +14,8 @@ nav_order: 3
 .publications .periodical { margin-bottom: 0.15rem; }
 .publications .title { font-weight: 600; }
 .pub-all { margin: 0 0 2rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
-.pub-all a { display: inline-block; padding: 0.5rem 1.2rem; border: 1.5px solid currentColor; border-radius: 6px; text-decoration: none; font-weight: 700; }
+.pub-all a { display: inline-block; padding: 0.5rem 1.2rem; border: 1.5px solid var(--global-theme-color); border-radius: 6px; background: var(--global-theme-color); color: #fff !important; text-decoration: none !important; font-weight: 700; transition: all 0.2s; }
+.pub-all a:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.25); }
 .lab-tag { display: inline-block; margin-right: 0.4rem; padding: 0.1rem 0.5rem; border-radius: 4px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.03em; color: #fff; vertical-align: middle; }
 .pub-all .lab-tag { margin: 0 0.5rem 0 0; padding: 0.1rem 0.5rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.4; color: #fff !important; text-decoration: none !important; vertical-align: middle; }
 .lab-tag.cnd { background: #A87600; }
