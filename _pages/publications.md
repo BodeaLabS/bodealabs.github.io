@@ -24,8 +24,8 @@ nav_order: 3
 </style>
 
 <div class="pub-all">
-<a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">CNDynamics full list on Google Scholar →</a>
-<a href="https://scholar.google.com/citations?hl=en&amp;user=g_jV6cYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">MNG full list on Google Scholar →</a>
+<a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Liviu Bodea's full list on Google Scholar →</a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=g_jV6cYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Gabriela Bodea's full list on Google Scholar →</a>
 </div>
 
 <h2 class="pub-heading">Selected publications</h2>
