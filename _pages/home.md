@@ -50,7 +50,7 @@ latest_posts:
 
 <div class="lab-grid">
 <div class="lab-card">
-<img src="/assets/img/Microglia_and_neurons_wide.jpg" alt="CNDynamics Lab banner">
+<img src="/assets/img/CND_banner.jpg" alt="CNDynamics Lab banner">
 <div class="lab-body">
 <h3>CNDynamics Lab</h3>
 <p class="full" style="font-size:0.95rem; font-weight:700; color:inherit;">Cellular Neuroimmunometabolism Dynamics</p>
@@ -60,7 +60,7 @@ latest_posts:
 </div>
 </div>
 <div class="lab-card">
-<img src="/assets/img/Microglia_and_neurons_wide.jpg" alt="MNG Lab banner">
+<img src="/assets/img/MNG_banner.jpg" alt="MNG Lab banner">
 <div class="lab-body">
 <h3>MNG Lab</h3>
 <p class="full" style="font-size:0.95rem; font-weight:700; color:inherit;">Molecular Neurogenetics</p>
