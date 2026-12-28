@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Liviu-Gabriel Bodea
+title: Dr. Liviu-Gabriel Bodea
 permalink: /team/liviu/
 nav: false
 ---
@@ -67,12 +67,12 @@ nav: false
 <div class="bp-top">
 <img src="/assets/img/Liviu-photo.jpg" alt="Dr. Liviu-Gabriel Bodea">
 <div>
-<p class="bp-name">Liviu-Gabriel Bodea</p>
+<p class="bp-name">Dr. Liviu-Gabriel Bodea</p>
 <p>Senior Research Fellow</p>
 <p><span class="lab-pill">CNDynamics Lab</span> Head</p>
 <p>Menzies Institute for Medical Research, University of Tasmania</p>
-<p>liviu.bodea (at) utas.edu.au</p>
 <p>Office 437c, 15-17 Liverpool Street, Hobart TAS 7000, Australia</p>
+<p>✉ liviu.bodea (at) utas.edu.au</p>
 <p class="bp-links"><a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.linkedin.com/in/liviu-gabriel-bodea/" target="_blank" rel="noopener">LinkedIn</a></p>
 </div>
 </div>
