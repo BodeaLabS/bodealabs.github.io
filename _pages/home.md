@@ -41,7 +41,7 @@ latest_posts:
 @media (max-width:700px){.lab-grid{grid-template-columns:1fr;}}
 </style>
 
-<p style="font-size:1.05rem; line-height:1.6; text-align:center; max-width:760px; margin:0 auto 1.5rem;"><strong style="color:#1F6F8B;">Bodea Labs</strong> exists because we believe that a healthier future for the brain starts with understanding it at the molecular level, from how it is built to how it fails. <strong style="color:#1F6F8B;">Two labs</strong>, two complementary approaches, <strong style="color:#1F6F8B;">one shared aim</strong>: to contribute to better ways of understanding the brain, preventing and treating neurodevelopmental and neurodegenerative conditions.</p>
+<p style="font-size:1.05rem; line-height:1.6; text-align:center; max-width:760px; margin:0 auto 1.5rem;"><strong style="color:#2698ba;">Bodea Labs</strong> exists because we believe that a healthier future for the brain starts with understanding it at the molecular level, from how it is built to how it fails. <strong style="color:#2698ba;">Two labs</strong>, two complementary approaches, <strong style="color:#2698ba;">one shared aim</strong>: to contribute to better ways of understanding the brain, preventing and treating neurodevelopmental and neurodegenerative conditions.</p>
 
 <div class="lab-grid">
 <div class="lab-card">
