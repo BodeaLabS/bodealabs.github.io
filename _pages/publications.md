@@ -7,14 +7,19 @@ nav: true
 nav_order: 3
 ---
 
-<!-- _pages/publications.md -->
-
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
+<style>
+.publications h2.bibliography { display: none; }
+.publications .author { display: none; }
+.publications .abbr { display: none; }
+.pub-all { margin: 2rem 0; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.pub-all a { display: inline-block; padding: 0.5rem 1.2rem; border: 1.5px solid currentColor; border-radius: 6px; text-decoration: none; font-weight: 700; }
+</style>
 
 <div class="publications">
+{% bibliography --query @*[selected=true] %}
+</div>
 
-{% bibliography %}
-
+<div class="pub-all">
+<a href="https://scholar.google.com/citations?user=n7b6d94AAAAJ&amp;hl=en&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Liviu's full list on Google Scholar →</a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=g_jV6cYAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Gabriela's full list on Google Scholar →</a>
 </div>
