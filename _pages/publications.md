@@ -2,12 +2,12 @@
 layout: page
 title: publications
 permalink: /publications/
-description: Selected publications from the CNDynamics and MNG labs.
 nav: true
 nav_order: 3
 ---
 
 <style>
+.post-title, .post-header, .post-description { display: none !important; }
 .publications h2.bibliography { display: none; }
 .publications .abbr { display: none; }
 .publications .periodical, .publications .periodical em { color: var(--global-theme-color); font-weight: 700; }
