@@ -23,11 +23,10 @@ latest_posts:
 .desc { display: none; }
 </style>
 
-<h1>Bodea Labs</h1>
-<p style="font-size: 1.3rem; margin-top: -0.5rem; margin-bottom: 1.5rem;">Molecular Neurogenetics &amp; Cellular Neuroimmunometabolism Dynamics </p>
-
-<div style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; margin-bottom: 2rem; overflow-x: hidden;">
-  <img src="/assets/img/BodeaLabsLogoColor.png" alt="Bodea Labs" style="display: block; margin: 0 auto; height: 180px; width: auto; max-width: 100%;">
+<div style="text-align: center; margin-bottom: 2rem;">
+<img src="/assets/img/BodeaLabsLogoColor.png" alt="Bodea Labs" style="display: block; margin: 0 auto 1rem; height: 180px; width: auto; max-width: 100%;">
+<h1 style="margin-bottom: 0.25rem;">Bodea Labs</h1>
+<p style="font-size: 1.3rem; margin: 0;">Molecular Neurogenetics &amp; Cellular Neuroimmunometabolism Dynamics</p>
 </div>
 
 <style>
