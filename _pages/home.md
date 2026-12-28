@@ -48,7 +48,7 @@ latest_posts:
 <img src="/assets/img/Microglia_and_neurons_wide.jpg" alt="CNDynamics Lab banner">
 <div class="lab-body">
 <h3>CNDynamics Lab</h3>
-<p class="full">Cellular Neuroimmunometabolism Dynamics</p>
+<p class="full" style="font-size:0.95rem; font-weight:700; color:inherit;">Cellular Neuroimmunometabolism Dynamics</p>
 <p class="tag">Studies how microglia adapt their metabolism, protein homeostasis and cellular responses in the healthy brain and neurological conditions. We build multi-omic and imaging datasets for AI approaches and validate their predictions to identify which microglial states drive disease.</p>
 <p class="pi">Led by Dr. Liviu-Gabriel Bodea</p>
 <a class="lab-btn" href="/cndynamics/">Visit lab →</a>
@@ -58,7 +58,7 @@ latest_posts:
 <img src="/assets/img/Microglia_and_neurons_wide.jpg" alt="MNG Lab banner">
 <div class="lab-body">
 <h3>MNG Lab</h3>
-<p class="full">Molecular Neurogenetics</p>
+<p class="full" style="font-size:0.95rem; font-weight:700; color:inherit;">Molecular Neurogenetics</p>
 <p class="tag">Studies retrotransposon biology in neural development and in the diseased brain, to understand how these mobile genetic elements are regulated and what they do to neural cells. We aim to identify the mechanisms that link retrotransposon activity to brain development and disease.</p>
 <p class="pi">Led by Dr. Gabriela O. Bodea</p>
 <a class="lab-btn" href="/mng/">Visit lab →</a>
