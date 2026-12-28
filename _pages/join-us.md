@@ -7,6 +7,8 @@ nav_order: 5
 ---
 
 <style>
+.post-title, .post-header { display: none !important; }
+.ju-intro { text-align: center; max-width: 760px; margin: 0 auto 1.25rem; }
 .ju-contact { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; margin: 1rem 0 1.5rem; }
 @media (max-width: 700px) { .ju-contact { grid-template-columns: 1fr; } }
 .ju-addr { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: stretch; margin: 1rem 0 2rem; }
@@ -29,7 +31,9 @@ nav_order: 5
 .ju-ack { font-style: italic; }
 </style>
 
-We are always keen to hear from motivated students, postdoctoral researchers and collaborators interested in microglial biology, retrotransposons and neurodegeneration. Please email the relevant lab head with your CV, a short statement of your research interests, and the names of two referees.
+<p class="ju-intro">We are always keen to hear from motivated students, postdoctoral researchers and collaborators interested in microglial biology, retrotransposons and neurodegeneration. Please email the relevant lab head with your CV, a short statement of your research interests, and the names of two referees.</p>
+
+<p class="ju-intro">Looking for a project? Read about <a href="/research/">our research</a> and meet <a href="/team/">the team</a> first.</p>
 
 <div class="ju-contact">
 <div class="ju-card">
@@ -45,8 +49,6 @@ We are always keen to hear from motivated students, postdoctoral researchers and
 <p>Retrotransposons in neural development and in the diseased brain.</p>
 </div>
 </div>
-
-Looking for a project? Read about [our research](/research/) and meet [the team](/team/) first.
 
 ## Location
 
