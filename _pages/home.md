@@ -70,6 +70,7 @@ latest_posts:
 </div>
 </div>
 </div>
+<p style="text-align: center; max-width: 760px; margin: 1.75rem auto 0; font-size: 0.9rem; font-style: italic; opacity: 0.85;">We acknowledge the palawa, the Tasmanian Aboriginal people, as the traditional owners of lutruwita (Tasmania), and pay our respects to Elders past and present.</p>
 
 <style>
 .lab-pill { display: inline-block !important; padding: 0.2rem 0.8rem !important; border-radius: 5px; font-size: 1.05rem !important; font-weight: 700 !important; letter-spacing: 0.02em; color: #fff !important; background: #A87600; line-height: 1.4; }
