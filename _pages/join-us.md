@@ -13,8 +13,9 @@ nav_order: 5
 @media (max-width: 700px) { .ju-contact { grid-template-columns: 1fr; } }
 .ju-addr { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: stretch; margin: 1rem 0 2rem; }
 @media (max-width: 700px) { .ju-addr { grid-template-columns: 1fr; } }
-.ju-photo { display: block; min-height: 260px; }
-.ju-photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; display: block; }
+.ju-photo { display: flex; flex-direction: column; min-height: 260px; }
+.ju-photo img { width: 100%; flex: 1; min-height: 0; object-fit: cover; border-radius: 12px; display: block; }
+.ju-photo span { display: block; padding: 0.5rem 0 0; font-size: 0.95rem; font-weight: 600; text-align: center; }
 .ju-card { position: relative; border: 1.5px solid rgba(128,128,128,0.3); border-radius: 12px; padding: 1.1rem 1.25rem; cursor: pointer; transition: all 0.2s; }
 .ju-card:hover, .ju-loc:hover { border-color: rgba(128,128,128,0.7); transform: translateY(-3px); }
 .ju-name a { color: var(--global-theme-color) !important; text-decoration: none !important; }
@@ -28,11 +29,9 @@ nav_order: 5
 .ju-loc span { display: block; padding: 0.6rem 0.75rem; font-size: 0.95rem; font-weight: 600; text-align: center; }
 .ju-map { width: 100%; height: 260px; border: 0; border-radius: 10px; margin-top: 0.75rem; }
 .ju-addr p { margin: 0; line-height: 2.1; }
-.ju-ack { font-style: italic; }
 </style>
 
 <p class="ju-intro">We are always keen to hear from motivated students, postdoctoral researchers and collaborators interested in microglial biology, retrotransposons and neurodegeneration. Please email the relevant lab head with your CV, a short statement of your research interests, and the names of two referees.</p>
-
 <p class="ju-intro">Looking for a project? Read about <a href="/research/">our research</a> and meet <a href="/team/">the team</a> first.</p>
 
 <div class="ju-contact">
@@ -72,9 +71,5 @@ Hobart TAS 7000, Australia
 </p>
 <iframe class="ju-map" src="https://www.google.com/maps?q=15-17+Liverpool+Street+Hobart+TAS+7000&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of the lab location"></iframe>
 </div>
-<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="Menzies Institute for Medical Research"></div>
+<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="UTAS Medical Science Precinct, Hobart"><span>MSP building</span></div>
 </div>
-
-## Acknowledgement of Country
-
-<p class="ju-ack">We acknowledge the palawa, the Tasmanian Aboriginal people, as the traditional owners of lutruwita (Tasmania), and pay our respects to Elders past and present.</p>
