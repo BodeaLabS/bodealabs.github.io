@@ -65,11 +65,11 @@ We are based in Hobart, Tasmania, on the banks of the Derwent River, with kunany
 <div>
 <p><span class="lab-pill">CNDynamics Lab</span> Menzies Institute for Medical Research<br>
 <span class="lab-pill mng">MNG Lab</span> School of Medicine<br>
-University of Tasmania<br>
+Medical Science Precinct, University of Tasmania<br>
 15-17 Liverpool Street<br>
 Hobart TAS 7000, Australia
 </p>
 <iframe class="ju-map" src="https://www.google.com/maps?q=15-17+Liverpool+Street+Hobart+TAS+7000&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of the lab location"></iframe>
 </div>
-<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="UTAS Medical Science Precinct, Hobart"><span>MSP building</span></div>
+<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="UTAS Medical Science Precinct, Hobart"><span>UTAS Medical Science Precinct, Hobart</span></div>
 </div>
