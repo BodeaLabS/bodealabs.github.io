@@ -229,3 +229,17 @@ html[data-theme-setting="light"] {
 #navbar a.title {
   color: var(--global-theme-color) !important;
 }
+
+/* Bodea Labs: site title on its own line, centred above the menu */
+@media (min-width: 576px) {
+  #navbar :has(> .navbar-brand) {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+  }
+
+  #navbar .navbar-brand {
+    flex: 0 0 100% !important;
+    text-align: center !important;
+    margin: 0 0 0.25rem 0 !important;
+  }
+}
