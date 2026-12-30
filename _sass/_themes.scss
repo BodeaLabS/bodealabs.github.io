@@ -243,3 +243,6 @@ html[data-theme-setting="light"] {
     margin: 0 0 0.25rem 0 !important;
   }
 }
+
+/* Bodea Labs: site title is plain text, not a link to home */
+#navbar .navbar-brand { pointer-events: none !important; cursor: default !important; }
