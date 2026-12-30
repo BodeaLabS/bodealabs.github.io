@@ -31,8 +31,8 @@ nav_order: 5
 .ju-addr p { margin: 0; line-height: 2.1; }
 </style>
 
-<p class="ju-intro">We are always keen to hear from motivated students, postdoctoral researchers and collaborators interested in microglial biology, retrotransposons and neurodegeneration. Please email the relevant lab head with your CV, a short statement of your research interests, and the names of two referees.</p>
-<p class="ju-intro">Looking for a project? Read about <a href="/research/">our research</a> and meet <a href="/team/">the team</a> first.</p>
+<p class="ju-intro">We are always keen to hear from motivated students, postdoctoral researchers and collaborators interested in microglial biology, retrotransposons and neurodegeneration.</p>
+<p class="ju-intro">Looking for a project? Read about <a href="/research/">our research</a> and meet <a href="/team/">the team</a> first. Then email the relevant lab head with your CV, a short statement of your research interests, and the names of two referees. Generic mass emails will not be considered.</p>
 
 <div class="ju-contact">
 <div class="ju-card">
