@@ -39,13 +39,11 @@ nav_order: 5
 <p><span class="lab-pill">CNDynamics Lab</span></p>
 <p class="ju-name"><a href="/team/liviu/">Dr. Liviu-Gabriel Bodea</a></p>
 <p><strong>Email:</strong> liviu.bodea (at) utas.edu.au</p>
-<p>Microglial metabolism, protein homeostasis and multi-omic datasets for AI.</p>
 </div>
 <div class="ju-card">
 <p><span class="lab-pill mng">MNG Lab</span></p>
 <p class="ju-name"><a href="/team/gabriela/">Dr. Gabriela O. Bodea</a></p>
 <p><strong>Email:</strong> gabriela.bodea (at) utas.edu.au</p>
-<p>Retrotransposons in neural development and in the diseased brain.</p>
 </div>
 </div>
 
@@ -65,11 +63,11 @@ We are based in Hobart, Tasmania, on the banks of the Derwent River, with kunany
 <div>
 <p><span class="lab-pill">CNDynamics Lab</span> Menzies Institute for Medical Research<br>
 <span class="lab-pill mng">MNG Lab</span> School of Medicine<br>
-Medical Science Precinct, University of Tasmania<br>
+University of Tasmania<br>
 15-17 Liverpool Street<br>
 Hobart TAS 7000, Australia
 </p>
 <iframe class="ju-map" src="https://www.google.com/maps?q=15-17+Liverpool+Street+Hobart+TAS+7000&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of the lab location"></iframe>
 </div>
-<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="UTAS Medical Science Precinct, Hobart"><span>UTAS Medical Science Precinct, Hobart</span></div>
+<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="Menzies Institute for Medical Research"><span>MSP building</span></div>
 </div>
