@@ -31,7 +31,7 @@ nav_order: 5
 .ju-addr p { margin: 0; line-height: 2.1; }
 </style>
 
-<p class="ju-intro">We are always keen to hear from motivated students, postdoctoral researchers and collaborators interested in microglial biology, retrotransposons and neurodegeneration.</p>
+<p class="ju-intro">We are always keen to hear from <strong>motivated students</strong>, <strong>postdoctoral researchers</strong> and <strong>collaborators</strong> interested in microglial biology, retrotransposons and neurodegeneration.</p>
 <p class="ju-intro">Looking for a project? Read about <a href="/research/">our research</a> and meet <a href="/team/">the team</a> first. Then email the relevant lab head with your CV, a short statement of your research interests, and the names of two referees. Generic mass emails will not be considered.</p>
 
 <div class="ju-contact">
@@ -63,11 +63,11 @@ We are based in Hobart, Tasmania, on the banks of the Derwent River, with kunany
 <div>
 <p><span class="lab-pill">CNDynamics Lab</span> Menzies Institute for Medical Research<br>
 <span class="lab-pill mng">MNG Lab</span> School of Medicine<br>
-Medicine Science Precinct, University of Tasmania<br>
+University of Tasmania<br>
 15-17 Liverpool Street<br>
 Hobart TAS 7000, Australia
 </p>
 <iframe class="ju-map" src="https://www.google.com/maps?q=15-17+Liverpool+Street+Hobart+TAS+7000&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of the lab location"></iframe>
 </div>
-<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="Menzies Institute for Medical Research"><span>UTAS Medicine Science Precinct</span></div>
+<div class="ju-photo"><img src="/assets/img/Menzies_building.jpg" alt="Menzies Institute for Medical Research"><span>MSP building</span></div>
 </div>
