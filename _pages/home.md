@@ -87,5 +87,3 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
-
-[Meet the team](/team/) · [Explore our research](/research/) · [Join us](/join-us/)
