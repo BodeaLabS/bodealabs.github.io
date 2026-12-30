@@ -17,23 +17,25 @@ nav_order: 2
 .rs-lab.mng { background: #C0272D; }
 .rs-card h3 { margin: 0 0 0.5rem; font-size: 1.2rem; font-weight: 700; }
 .rs-card p { margin: 0 0 1rem; }
-.rs-labs { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
-.rs-labs a.lab-pill { font-size: 1rem; padding: 0.3rem 1rem; transition: all 0.2s; }
-.rs-labs a.lab-pill:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.25); }
-.rs-pub { grid-column: 1 / -1; display: block; padding: 1.1rem 1.25rem; border-radius: 12px; background: var(--global-theme-color); color: #fff !important; text-align: center; text-decoration: none !important; font-size: 1.2rem; font-weight: 700; box-shadow: 0 2px 10px rgba(0,0,0,0.12); transition: all 0.2s; }
-.rs-pub:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,0.25); color: #fff !important; }
+.rs-top { display: flex; flex-direction: column; gap: 0.75rem; width: fit-content; max-width: 100%; margin: 0 auto 1.75rem; }
+.rs-row { display: flex; justify-content: center; gap: 0.75rem; }
+.rs-top a.lab-pill { font-size: 1rem; padding: 0.3rem 1rem !important; text-align: center; transition: all 0.2s; }
+.rs-top a.lab-pill:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.25); }
+.rs-top a.rs-pub { background: var(--global-theme-color) !important; text-decoration: none !important; }
 .rs-btn { margin-top: auto; display: inline-block; padding: 0.3rem 0.9rem; border: 1.5px solid var(--global-theme-color); border-radius: 6px; color: var(--global-theme-color) !important; text-decoration: none !important; font-size: 0.9rem; }
 .rs-btn:hover { background: var(--global-theme-color); color: #fff !important; }
 </style>
 
 <p class="rs-intro"><span style="color: var(--global-theme-color); font-weight: 700;">Bodea Labs</span> combine complementary approaches: brain biology of how cells function and adapt their processes or fail to do so, genomics of how the genome is regulated during development and disease, and proteomic and network-level omics that reveal how all these processes connect. Together, we aim to identify the mechanisms that drive brain function, from neurodevelopmental to neurodegenerative conditions.</p>
 
-<div class="rs-grid">
-<div class="rs-labs">
+<div class="rs-top">
+<div class="rs-row">
 <a class="lab-pill" href="/cndynamics/">CNDynamics Lab ↗</a>
 <a class="lab-pill mng" href="/mng/">MNG Lab ↗</a>
 </div>
-<a class="rs-pub" href="/publications/">our publications ↗</a>
+<a class="lab-pill rs-pub" href="/publications/">our publications ↗</a>
+</div>
+<div class="rs-grid">
 <div class="rs-card">
 <span class="rs-lab">CNDynamics Lab</span>
 <h3>Microglial metabolism and protein homeostasis</h3>
