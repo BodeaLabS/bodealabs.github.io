@@ -46,7 +46,20 @@ latest_posts:
 @media (max-width:700px){.lab-grid{grid-template-columns:1fr;}}
 </style>
 
-<p style="font-size:1.05rem; line-height:1.6; text-align:center; max-width:760px; margin:0 auto 1.5rem;"><strong style="color:#2698ba;">Bodea Labs</strong> exists because we believe that a healthier future for the brain starts with understanding it at the molecular level, from how it is built to how it fails. <strong style="color:#2698ba;">Two labs</strong>, two complementary approaches, <strong style="color:#2698ba;">one shared aim</strong>: to contribute to better ways of understanding the brain, preventing and treating neurodevelopmental and neurodegenerative conditions.</p>
+<p style="font-size:1.1rem; line-height:1.6; text-align:center; max-width:760px; margin:0 auto 1.5rem;"><strong style="color:#2698ba;">Bodea Labs</strong> brings together two complementary labs at the University of Tasmania. We study how the brain's immune cells, microglia, and the regulation of the genome shape brain development and dementia. We collaborate widely and welcome motivated students and postdocs.</p>
+<style>
+.aud{display:flex;flex-wrap:wrap;justify-content:center;gap:0.9rem;margin:0 auto 1.25rem;}
+.aud a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.15rem;min-width:270px;padding:0.8rem 1.4rem;border-radius:10px;background:var(--global-theme-color);color:#fff !important;text-align:center;text-decoration:none !important;box-shadow:0 2px 10px rgba(0,0,0,0.12);transition:all 0.2s;}
+.aud a:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,0.25);}
+.aud small{font-size:0.8rem;opacity:0.9;letter-spacing:0.02em;}
+.aud strong{font-size:1.1rem;}
+.supp{text-align:center;max-width:760px;margin:0 auto 1.5rem;font-size:0.9rem;opacity:0.85;}
+</style>
+<div class="aud">
+<a href="/research/"><small>For collaborators and reviewers</small><strong>Our research and publications ↗</strong></a>
+<a href="/join-us/"><small>For prospective students and postdocs</small><strong>Join us ↗</strong></a>
+</div>
+<p class="supp">Our work is supported by NHMRC, BBRF and Dementia Australia, with partners at the University of Queensland and the Menzies Institute. <a href="/support/">See all supporters</a></p>
 
 <div class="lab-grid">
 <div class="lab-card">
@@ -70,7 +83,8 @@ latest_posts:
 </div>
 </div>
 </div>
-<p style="text-align: center; max-width: 760px; margin: 1.75rem auto 0; font-size: 0.9rem; font-style: italic; opacity: 0.85;">We acknowledge the palawa, the Tasmanian Aboriginal people, as the traditional owners of lutruwita (Tasmania), and pay our respects to Elders past and present.</p>
+<p style="font-size:0.95rem; line-height:1.6; text-align:center; max-width:760px; margin:1.75rem auto 0;"><strong style="color:#2698ba;">Bodea Labs</strong> exists because we believe that a healthier future for the brain starts with understanding it at the molecular level, from how it is built to how it fails. <strong style="color:#2698ba;">Two labs</strong>, two complementary approaches, <strong style="color:#2698ba;">one shared aim</strong>: to contribute to better ways of understanding the brain, preventing and treating neurodevelopmental and neurodegenerative conditions.</p>
+<p style="text-align: center; max-width: 760px; margin: 1rem auto 0; font-size: 0.85rem; font-style: italic; opacity: 0.85;">We acknowledge the palawa, the Tasmanian Aboriginal people, as the traditional owners of lutruwita (Tasmania), and pay our respects to Elders past and present.</p>
 
 <style>
 .lab-pill { display: inline-block !important; padding: 0.2rem 0.8rem !important; border-radius: 5px; font-size: 1.05rem !important; font-weight: 700 !important; letter-spacing: 0.02em; color: #fff !important; background: #A87600; line-height: 1.4; }
@@ -87,3 +101,5 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
+
+[Meet the team](/team/) · [Explore our research](/research/) · [Join us](/join-us/)
