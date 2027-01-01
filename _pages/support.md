@@ -20,6 +20,7 @@ nav_order: 6
 .sp-donate:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,0.25); }
 .sp-donate b { display: block; font-size: 1.2rem; }
 .sp-donate span { display: block; margin-top: 0.25rem; font-size: 0.95rem; }
+.sp-head { grid-column: 1 / -1; text-align: center; margin: 0.5rem 0 0; font-size: 1.1rem; font-weight: 700; color: var(--global-theme-color); }
 .sp-thanks { text-align: center; max-width: 760px; margin: 2rem auto 0; }
 </style>
 
@@ -29,6 +30,8 @@ nav_order: 6
 
 <div class="sp-grid">
 
+<h3 class="sp-head">Current support</h3>
+
 <a class="sp-card" href="https://www.nhmrc.gov.au/" target="_blank" rel="noopener">
 <div class="sp-logo"><img src="/assets/img/nhmrc.png" alt="NHMRC" onerror="this.style.display='none'"></div>
 </a>
@@ -37,16 +40,18 @@ nav_order: 6
 <div class="sp-logo"><img src="/assets/img/bbrf.png" alt="BBRF" onerror="this.style.display='none'"></div>
 </a>
 
+<a class="sp-card" href="https://www.utas.edu.au/menzies" target="_blank" rel="noopener">
+<div class="sp-logo"><img src="/assets/img/menzies.png" alt="Menzies Institute for Medical Research" onerror="this.style.display='none'"></div>
+</a>
+
+<h3 class="sp-head">Earlier support</h3>
+
 <a class="sp-card" href="https://www.dementia.org.au/" target="_blank" rel="noopener">
 <div class="sp-logo"><img src="/assets/img/dementia-australia.png" alt="Dementia Australia" onerror="this.style.display='none'"></div>
 </a>
 
 <a class="sp-card" href="https://www.uq.edu.au/" target="_blank" rel="noopener">
 <div class="sp-logo"><img src="/assets/img/uq.png" alt="University of Queensland" onerror="this.style.display='none'"></div>
-</a>
-
-<a class="sp-card" href="https://www.utas.edu.au/menzies" target="_blank" rel="noopener">
-<div class="sp-logo"><img src="/assets/img/menzies.png" alt="Menzies Institute for Medical Research" onerror="this.style.display='none'"></div>
 </a>
 
 <a class="sp-donate" href="https://www.utas.edu.au/menzies/donate" target="_blank" rel="noopener">
