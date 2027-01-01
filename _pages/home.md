@@ -56,10 +56,10 @@ latest_posts:
 .supp{text-align:center;max-width:760px;margin:0 auto 1.5rem;font-size:0.9rem;opacity:0.85;}
 </style>
 <div class="aud">
-<a href="/research/"><small>For collaborators and reviewers</small><strong>Our research and publications ↗</strong></a>
-<a href="/join-us/"><small>For prospective students and postdocs</small><strong>Join us ↗</strong></a>
+<a href="/research/"><small>For researchers and funders</small><strong>Our research and publications ↗</strong></a>
+<a href="/join-us/"><small>For students and postdocs</small><strong>Join us ↗</strong></a>
 </div>
-<p class="supp">Our work is supported by NHMRC, BBRF and Dementia Australia, with partners at the University of Queensland and the Menzies Institute. <a href="/support/">See all supporters</a></p>
+<p class="supp">Our work is supported by NHMRC, BBRF and the Menzies Institute, with earlier support from Dementia Australia and the University of Queensland. <a href="/support/">See all supporters</a></p>
 
 <div class="lab-grid">
 <div class="lab-card">
